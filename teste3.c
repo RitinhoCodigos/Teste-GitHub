@@ -2,7 +2,7 @@
 
 int main()
 {
-    printf("Privet!\n");
+    printf("Privet!jsajhjdsa\n");
 
     return 0;
 }
